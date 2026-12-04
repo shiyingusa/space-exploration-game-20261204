@@ -1,5 +1,9 @@
 # Starlight Survey
 
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/shiyingusa/space-exploration-game-20261204/rank.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/shiyingusa/space-exploration-game-20261204/reward.svg)](https://make.fun/c/best-space-exploration-game-20261204-1200)
+
 A complete, original space exploration game for the make.fun bounty
 "Make the best space exploration game" (best-space-exploration-game-20261204-1200).
 
